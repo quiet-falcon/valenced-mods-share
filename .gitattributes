@@ -1,0 +1,5 @@
+# Patches must stay byte for byte, or they stop rebuilding the ZIP
+*.patch -text
+*.zip binary
+*.xlsx binary
+*.svg text eol=lf
